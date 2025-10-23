@@ -1,0 +1,13 @@
+;
+; 0.168.192
+;
+$TTL	86400
+@   IN  SOA debian.alfonso.test. admin.alfonso.test. (
+	  160320062	;Serial
+	       3600	;Refresh
+	       1800	;Retry
+	     604800	;Expire
+	      86400 )	; Negative Cache TTL
+;
+@	IN  NS	    debian.alfonso.test.
+100		IN  PTR		debian.alfonso.test.
